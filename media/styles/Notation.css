@@ -115,3 +115,11 @@ a.old {
 	background-color: var(--pink);
 	color: white;
 }
+
+pre.non-p{
+	line-height: 1;
+}
+
+pre{
+	margin-bottom: 2%;
+}

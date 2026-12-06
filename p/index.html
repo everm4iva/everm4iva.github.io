@@ -1,57 +1,60 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=0.9" />
-    <title>Projects</title>
-    <meta
-      name="robots"
-      content="index, nofollow, noarchive, nosnippet, translate"
-    />
-    <link rel="shortcut icon" href="../favicon.png" type="image/png" />
-    <!-- files -->
-    <link rel="stylesheet" href="./root.css" />
-    <link rel="stylesheet" href="./mobile.css" />
-		<script src="script.js" defer></script>
-    <script src="mobile.js" defer></script>
-  </head>
-  <body>
-		<!-- ### left ### -->
-    <div class="p-left" id="p-left">
-      <header>
-        <h2>Projects</h2>
-        <blockquote>
-          Note: blinking-border project tiles are the projects in active
-          development and those with saturation blinks are paused, the remaining
-          are "finished" or just not active.
-        </blockquote>
-        <p>
-          [ published: 28 | documented: +50 | paused: 2 | active: 1 | cooking: 5
-          ]
-        </p>
 
-        <p>
-          <a href="../index.html"><- go back</a> /
-          <a href="./states.txt">See states (txt)</a> /
-					<a href="./states.json">See states (Json)</a>
-        </p>
-        <!-- <a href="./raw-list.md">View Raw Project list (includes more that doesn't show here)</a> -->
-      </header>
-					<main>
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=0.9" />
+	<title>Projects</title>
+	<meta name="robots" content="index, nofollow, noarchive, nosnippet, translate" />
+	<link rel="shortcut icon" href="../favicon.png" type="image/png" />
+	<!-- files -->
+	<link rel="stylesheet" href="./root.css" />
+	<link rel="stylesheet" href="./mobile.css" />
+	<script src="script.js" defer></script>
+	<script src="mobile.js" defer></script>
+</head>
+
+<body>
+	<!-- ### left ### -->
+	<div class="p-left" id="p-left">
+		<header>
+			<h2>Projects</h2>
+			<blockquote>
+				Note: blinking-border project tiles are the projects in active
+				development and those with saturation blinks are paused, the remaining
+				are "finished" or just not active.
+			</blockquote>
+			<p>
+				[ published: 28 | documented: +50 | paused: 2 | active: 2 | cooking: 2
+				]
+			</p>
+
+			<p>
+				<a href="../index.html"><- go back</a> /
+						<a href="./states.txt">See states (txt)</a> /
+						<a href="./states.json">See states (Json)</a>
+			</p>
+			<!-- <a href="./raw-list.md">View Raw Project list (includes more that doesn't show here)</a> -->
+		</header>
+		<main>
 			<section class="year-section">
-				<h2>2026 (14)</h2>
+				<h2>2026 (15)</h2>
 				<div class="project-grid">
-					<a
-						class="project-tile" onclick="openproject('sillyguy'); return false">
+					<a class="project-tile indev" onclick="openproject('dazewave'); return false">
+						<img src="./info/daze-solid.png" alt="no-img" />
+						<div class="project-details">
+							<div class="p-title">dazewave</div>
+							<div class="p-details">november • ridiculously colorful music app</div>
+						</div>
+					</a>
+					<a class="project-tile" onclick="openproject('sillyguy'); return false">
 						<img src="./info/sillyguy.png" alt="no-img" />
 						<div class="project-details">
 							<div class="p-title">sillyguy</div>
 							<div class="p-details">october • silly guy in a mobile app</div>
 						</div>
 					</a>
-					<a
-						onclick="openproject('frameless'); return false"
-						class="project-tile"
+					<a onclick="openproject('frameless'); return false" class="project-tile"
 						style="--gradient: linear-gradient(135deg, #fff000 0%, #fff000 100%)">
 						<img src="./info/frameless.png" alt="no-img" />
 						<div class="project-details">
@@ -59,9 +62,7 @@
 							<div class="p-details">september • electron app template</div>
 						</div>
 					</a>
-					<a
-						onclick="openproject('zcam'); return false"
-						class="project-tile"
+					<a onclick="openproject('zcam'); return false" class="project-tile"
 						style="--gradient: linear-gradient(135deg, #e900ff 0%, #ee0089 100%)">
 						<img src="./info/zcam.png" alt="no-img" />
 						<div class="project-details">
@@ -82,31 +83,29 @@
 							<div class="p-title">FunnyLetters</div>
 							<div class="p-details">june • type and see letters jumping</div>
 						</div>
-					<a class="project-tile paused" onclick="openproject('starl'); return false">
-						<img src="../media/base/@projects/starl/GlitterMadness-t.png" alt="no-img" />
-						<div class="project-details">
-							<div class="p-title">starl</div>
-							<div class="p-details">may • open, streaming music platform</div>
-						</div>
-					</a>
-					<a onclick="openproject('xmlm-cli'); return false" class="project-tile">
-						<img src="./info/had-icon.PNG" alt="no-img" />
-						<div class="project-details">
-							<div class="p-title">xmlm-cli</div>
-							<div class="p-details">may • CLI tool, convert xml to text summary</div>
-						</div>
-					</a>
-					<a
-						onclick="openproject('lasagna'); return false"
-						class="project-tile"
-						style="--gradient: linear-gradient(135deg, #ffb293 0%, #ff3b6d 100%)">
-						<img src="./lasagna/favicon.ico" alt="lasagna" />
-						<div class="project-details">
-							<div class="p-title">lasagna</div>
-							<div class="p-details">may • mobile app, money to lasagna!</div>
-						</div>
-					</a>
-					<!-- <a
+						<a class="project-tile paused" onclick="openproject('starl'); return false">
+							<img src="../media/base/@projects/starl/GlitterMadness-t.png" alt="no-img" />
+							<div class="project-details">
+								<div class="p-title">starl</div>
+								<div class="p-details">may • open, streaming music platform</div>
+							</div>
+						</a>
+						<a onclick="openproject('xmlm-cli'); return false" class="project-tile">
+							<img src="./info/had-icon.PNG" alt="no-img" />
+							<div class="project-details">
+								<div class="p-title">xmlm-cli</div>
+								<div class="p-details">may • CLI tool, convert xml to text summary</div>
+							</div>
+						</a>
+						<a onclick="openproject('lasagna'); return false" class="project-tile"
+							style="--gradient: linear-gradient(135deg, #ffb293 0%, #ff3b6d 100%)">
+							<img src="./lasagna/favicon.ico" alt="lasagna" />
+							<div class="project-details">
+								<div class="p-title">lasagna</div>
+								<div class="p-details">may • mobile app, money to lasagna!</div>
+							</div>
+						</a>
+						<!-- <a
 						class="project-tile unfinished"
 						href="https://github.com/everm4iva/instance"
 						style="--gradient: linear-gradient(135deg, #ffffff 0%, #ffffff 100%)">
@@ -116,46 +115,39 @@
 							<div class="p-details">may • web browser • Hightly costumizable!</div>
 						</div>
 					</a> -->
-					<a
-						onclick="openproject('archi'); return false"
-						class="project-tile paused"
-						style="background-image: url('./info/Archi2-bg.png')">
-						<img src="../media/base/@projects/archi/archi2.png" alt="archi" />
-						<div class="project-details">
-							<div class="p-title">archi</div>
-							<div class="p-details">april • logic-optimized SLM AI models</div>
-						</div>
-					</a>
-					<a
-						href="" onclick="openproject('livid'); return false"
-						class="project-tile"
-						style="--gradient: linear-gradient(135deg, #333333 0%, #333333 100%)">
-						<img src="../media/base/@projects/other/livid.png" alt="Livid" />
-						<div class="project-details">
-							<div class="p-title">LIVID (experiment)</div>
-							<div class="p-details">april • AI 3d/ambient builder</div>
-						</div>
-					</a>
-					<a class="project-tile" style="--gradient: linear-gradient(135deg, #000000 0%, #000000 100%)" onclick="openproject('blueberry'); return false">
-						<img
-							src="../media/base/@projects/BlueBerry/BlueBerry-browser-nobg-colored.svg"
-							alt="blue berries punk" />
-						<div class="project-details">
-							<div class="p-title">BlueBerry (experiment)</div>
-							<div class="p-details">march • agentic simplyprivate instance</div>
-						</div>
-					</a>
-					<a
-						onclick="openproject('downsrc'); return false"
-						class="project-tile"
-						style="--gradient: linear-gradient(135deg, #ff7f27 0%, #ff7f27 100%)">
-						<img src="../media/base/@projects/downsrc/downsrc.png" alt="downsrc" />
-						<div class="project-details">
-							<div class="p-title">downsrc</div>
-							<div class="p-details">february • CLI tool to download websites</div>
-						</div>
-					</a>
-					<!-- <a
+						<a onclick="openproject('archi'); return false" class="project-tile paused"
+							style="background-image: url('./info/Archi2-bg.png')">
+							<img src="../media/base/@projects/archi/archi2.png" alt="archi" />
+							<div class="project-details">
+								<div class="p-title">archi</div>
+								<div class="p-details">april • logic-optimized SLM AI models</div>
+							</div>
+						</a>
+						<a href="" onclick="openproject('livid'); return false" class="project-tile"
+							style="--gradient: linear-gradient(135deg, #333333 0%, #333333 100%)">
+							<img src="../media/base/@projects/other/livid.png" alt="Livid" />
+							<div class="project-details">
+								<div class="p-title">LIVID (experiment)</div>
+								<div class="p-details">april • AI 3d/ambient builder</div>
+							</div>
+						</a>
+						<a class="project-tile" style="--gradient: linear-gradient(135deg, #000000 0%, #000000 100%)"
+							onclick="openproject('blueberry'); return false">
+							<img src="../media/base/@projects/BlueBerry/BlueBerry-browser-nobg-colored.svg" alt="blue berries punk" />
+							<div class="project-details">
+								<div class="p-title">BlueBerry (experiment)</div>
+								<div class="p-details">march • agentic simplyprivate instance</div>
+							</div>
+						</a>
+						<a onclick="openproject('downsrc'); return false" class="project-tile"
+							style="--gradient: linear-gradient(135deg, #ff7f27 0%, #ff7f27 100%)">
+							<img src="../media/base/@projects/downsrc/downsrc.png" alt="downsrc" />
+							<div class="project-details">
+								<div class="p-title">downsrc</div>
+								<div class="p-details">february • CLI tool to download websites</div>
+							</div>
+						</a>
+						<!-- <a
 						class="project-tile unfinished"
 						style="--gradient: linear-gradient(135deg, #d43668 0%, #d43668 100%)">
 						<img src="../media/base/@projects/Curya/curya.png" alt="Curya!" />
@@ -164,28 +156,27 @@
 							<div class="p-details">february • desktop tool • 2d Animator & audio editor</div>
 						</div>
 					</a> -->
-					<a onclick="openproject('puplbrowser'); return false" class="project-tile indev">
-						<img src="./info/noimg.png" alt="no-img" />
-						<div class="project-details">
-							<div class="p-title">puplbrowser (in dev)</div>
-							<div class="p-details">january • big project, planning phase...</div>
-						</div>
-					</a>
-					<a class="project-tile" onclick="openproject('star'); return false" style="--gradient: linear-gradient(135deg, #ff00dd 0%, #01ff11 100%)">
-						<img src="../media/base/@projects/other/StarMusic.png" alt="starmusic" />
-						<div class="project-details">
-							<div class="p-title">Star (experiment)</div>
-							<div class="p-details">january • mobile music app</div>
-						</div>
-					</a>
+						<a onclick="openproject('puplbrowser'); return false" class="project-tile indev">
+							<img src="./info/noimg.png" alt="no-img" />
+							<div class="project-details">
+								<div class="p-title">puplbrowser (in dev)</div>
+								<div class="p-details">january • big project, planning phase...</div>
+							</div>
+						</a>
+						<a class="project-tile" onclick="openproject('star'); return false"
+							style="--gradient: linear-gradient(135deg, #ff00dd 0%, #01ff11 100%)">
+							<img src="../media/base/@projects/other/StarMusic.png" alt="starmusic" />
+							<div class="project-details">
+								<div class="p-title">Star (experiment)</div>
+								<div class="p-details">january • mobile music app</div>
+							</div>
+						</a>
 				</div>
 			</section>
 			<section class="year-section">
 				<h2>2025 (8)</h2>
 				<div class="project-grid">
-					<a
-						onclick="openproject('fractal'); return false"
-						class="project-tile"
+					<a onclick="openproject('fractal'); return false" class="project-tile"
 						style="--gradient: linear-gradient(135deg, #4714ff 0%, #4714ff 100%)">
 						<img src="../media/base/@projects/FRACTAL/fractal.png" alt="FRACTAL" />
 						<div class="project-details">
@@ -193,9 +184,7 @@
 							<div class="p-details">december • web-game, fun shooter</div>
 						</div>
 					</a>
-					<a
-						onclick="openproject('oceanboard'); return false"
-						class="project-tile"
+					<a onclick="openproject('oceanboard'); return false" class="project-tile"
 						style="--gradient: linear-gradient(135deg, #9b2a48 0%, #e43967 100%)">
 						<img src="../media/base/@projects/OceanBoard/Icon-pink.png" alt="OceanBoard" />
 						<div class="project-details">
@@ -203,9 +192,7 @@
 							<div class="p-details">november • web writing/Creative tool</div>
 						</div>
 					</a>
-					<a
-						onclick="openproject('bubbleplay'); return false"
-						class="project-tile"
+					<a onclick="openproject('bubbleplay'); return false" class="project-tile"
 						style="--gradient: linear-gradient(135deg, #ae52c5 0%, #ac50c3 99%, #fefefe 100%)">
 						<img src="../media/base/@projects/BubblePlay/Play.cute.rounded@4x.png" alt="BubblePlay" />
 						<div class="project-details">
@@ -220,9 +207,7 @@
 							<div class="p-details">october • horror retro game</div>
 						</div>
 					</a>
-					<a
-						onclick="openproject('sparky'); return false"
-						class="project-tile"
+					<a onclick="openproject('sparky'); return false" class="project-tile"
 						style="--gradient: linear-gradient(135deg, #000000 0%, #000000 100%)">
 						<img src="../media/base/@projects/Sparky/Sparky-B&C.svg" alt="Sparky" />
 						<div class="project-details">
@@ -230,9 +215,7 @@
 							<div class="p-details">october • shooter/retro 3d Game</div>
 						</div>
 					</a>
-					<a
-						onclick="openproject('oriana'); return false"
-						class="project-tile"
+					<a onclick="openproject('oriana'); return false" class="project-tile"
 						style="--gradient: linear-gradient(135deg, #fc6cff 0%, #d3926b 100%)">
 						<img src="../media/base/@projects/Oriana/Oriana.png" alt="OrianaTerminal" />
 						<div class="project-details">
@@ -240,9 +223,7 @@
 							<div class="p-details">july • desktop app, self-host development framework</div>
 						</div>
 					</a>
-					<a
-						onclick="openproject('room21'); return false"
-						class="project-tile"
+					<a onclick="openproject('room21'); return false" class="project-tile"
 						style="--gradient: linear-gradient(135deg, #8432a9 0%, #59336e 100%)">
 						<img src="../media/base/@projects/Room21/Room21.png" alt="Room21" />
 						<div class="project-details">
@@ -263,9 +244,7 @@
 			<section class="year-section">
 				<h2>2024 (4)</h2>
 				<div class="project-grid">
-					<a
-						onclick="openproject('lma'); return false"
-						class="project-tile"
+					<a onclick="openproject('lma'); return false" class="project-tile"
 						style="--gradient: linear-gradient(135deg, #a62164 0%, #0e3f44 100%)">
 						<img src="../media/base/@projects/other/LMA.png" alt="LMA" />
 						<div class="project-details">
@@ -273,9 +252,7 @@
 							<div class="p-details">november • desktop, AI prompt to 3D object & presentation</div>
 						</div>
 					</a>
-					<a
-						onclick="openproject('world2'); return false"
-						class="project-tile"
+					<a onclick="openproject('world2'); return false" class="project-tile"
 						style="--gradient: linear-gradient(135deg, #6c7e44 0%, #6e8249 100%)">
 						<img src="../media/base/@projects/other/world2.jpg" alt="World2" />
 						<div class="project-details">
@@ -283,9 +260,7 @@
 							<div class="p-details">september • Desktop game • Multiplayer/Multidimentional</div>
 						</div>
 					</a>
-					<a
-						onclick="openproject('astrodist'); return false"
-						class="project-tile"
+					<a onclick="openproject('astrodist'); return false" class="project-tile"
 						style="--gradient: linear-gradient(135deg, #000000 0%, #000000 100%)">
 						<img src="../media/base/@projects/other/earth.png" alt="Astrodist" />
 						<div class="project-details">
@@ -293,9 +268,7 @@
 							<div class="p-details">june • mobile asteroid shooter game</div>
 						</div>
 					</a>
-					<a
-						onclick="openproject('riusbrowser'); return false"
-						class="project-tile"
+					<a onclick="openproject('riusbrowser'); return false" class="project-tile"
 						style="--gradient: linear-gradient(135deg, #04531a 0%, #0b7328 100%)">
 						<img src="../media/base/@projects/other/Rius.ico" alt="Rius Browser" />
 						<div class="project-details">
@@ -316,9 +289,7 @@
 							<div class="p-details">december • website - ai based search engine</div>
 						</div>
 					</a>
-					<a
-						onclick="openproject('simplyprivate'); return false"
-						class="project-tile"
+					<a onclick="openproject('simplyprivate'); return false" class="project-tile"
 						style="--gradient: linear-gradient(135deg, #330824 0%, #3e0346 100%)">
 						<img src="../media/base/@projects/SimplyPrivate/mdcut-flowerW.png" alt="SimplyPrivate" />
 						<div class="project-details">
@@ -326,19 +297,15 @@
 							<div class="p-details">october • web-browser</div>
 						</div>
 					</a>
-					<a
-						onclick="openproject('streamify'); return false"
-						class="project-tile"
+					<a onclick="openproject('streamify'); return false" class="project-tile"
 						style="--gradient: linear-gradient(135deg, #71001e 0%, #690d1a 100%)">
 						<img src="../media/base/@projects/Streamify/StreamifyIcon.png" alt="Streamify" />
 						<div class="project-details">
 							<div class="p-title">Streamify</div>
-							<div class="p-details">june • desktop,  local video gallery + stream YouTube/Spotify</div>
+							<div class="p-details">june • desktop, local video gallery + stream YouTube/Spotify</div>
 						</div>
 					</a>
-					<a
-						onclick="openproject('rainos'); return false"
-						class="project-tile"
+					<a onclick="openproject('rainos'); return false" class="project-tile"
 						style="--gradient: linear-gradient(135deg, #ffffff 0%, #ffffff 100%)">
 						<img src="../media/base/@projects/other/rainos.png" alt="RainOs" />
 						<div class="project-details white">
@@ -346,9 +313,7 @@
 							<div class="p-details">february • web-based OS</div>
 						</div>
 					</a>
-					<a
-						onclick="openproject('ruby'); return false"
-						class="project-tile"
+					<a onclick="openproject('ruby'); return false" class="project-tile"
 						style="--gradient: linear-gradient(135deg, #861121 0%, #690d1a 100%)">
 						<img src="../media/base/@projects/Ruby/ruby2.png" alt="RubyAi" />
 						<div class="project-details">
@@ -361,9 +326,7 @@
 			<section class="year-section">
 				<h2>2022 (~4)</h2>
 				<div class="project-grid">
-					<a
-						href="../r/europia/index.html"
-						class="project-tile"
+					<a href="../r/europia/index.html" class="project-tile"
 						style="--gradient: linear-gradient(135deg, #000000 0%, #000000 100%)">
 						<img src="../media/base/@projects/other/europia.webp" alt="no-img" />
 						<div class="project-details">
@@ -403,49 +366,51 @@
 			</p>
 			<!-- <p>Public ideas file: <a href="./project-list.md">project-list.md</a></p> -->
 		</footer>
-    </div>
-		<!-- ### right ### -->
-    <div class="sheet-backdrop" aria-hidden="true"></div>
-    <div class="p-right empty" id="p-right">
-      <div class="sheet-handle" aria-hidden="true"></div>
-      <button class="sheet-close" type="button" aria-label="Close project info">close</button>
-			<div class="empty">
-				<div class="e-detail">click a project to see more about it</div>
-			</div>
-			<div class="preview">
-				<div class="header">
-					<div class="icon-container">
-						<img src="./info/sillyguy.png" alt="">
-					</div>
-					<div class="info">
-						<div class="title">sillyguy (active)</div>
-						<div class="mininfo">october 2026 • mobile app</div>
-						<div class="description">
-							<p>Yea... putting it simply: cordova-based web-app that just displays a blank white screen with a silly dancing figure named "silly guy".
-							</p>
-						</div>
-						<div class="languages">
-							<div class="item js" title="Language: JavaScript"></div>
-							<div class="item java" title="Language: Java"></div>
-							<div class="item py" title="Language: Python"></div>
-							<div class="item asm" title="Language: Assembly"></div>
-							<div class="item css" title="Language: CSS"></div>
-							<div class="item cpp" title="Language: C++"></div>
-							<div class="item cs" title="Language: C#"></div>
-							<div class="item c" title="Language: C"></div>
-							<div class="item rust" title="Language: Rust"></div>
-							<div class="item ts" title="Language: Typescript"></div>
-						</div>
-					</div>
-				</div>
-				<div class="body">
-					<h2>Links</h2>
-					<div class="list">
-						<ul></ul>
-					</div>
-				</div>
-				<div class="no-links">no links here lol</div>
-			</div>
+	</div>
+	<!-- ### right ### -->
+	<div class="sheet-backdrop" aria-hidden="true"></div>
+	<div class="p-right empty" id="p-right">
+		<div class="sheet-handle" aria-hidden="true"></div>
+		<button class="sheet-close" type="button" aria-label="Close project info">close</button>
+		<div class="empty">
+			<div class="e-detail">click a project to see more about it</div>
 		</div>
-  </body>
+		<div class="preview">
+			<div class="header">
+				<div class="icon-container">
+					<img src="./info/sillyguy.png" alt="">
+				</div>
+				<div class="info">
+					<div class="title">sillyguy (active)</div>
+					<div class="mininfo">october 2026 • mobile app</div>
+					<div class="description">
+						<p>Yea... putting it simply: cordova-based web-app that just displays a blank white screen with a silly
+							dancing figure named "silly guy".
+						</p>
+					</div>
+					<div class="languages">
+						<div class="item js" title="Language: JavaScript"></div>
+						<div class="item java" title="Language: Java"></div>
+						<div class="item py" title="Language: Python"></div>
+						<div class="item asm" title="Language: Assembly"></div>
+						<div class="item css" title="Language: CSS"></div>
+						<div class="item cpp" title="Language: C++"></div>
+						<div class="item cs" title="Language: C#"></div>
+						<div class="item c" title="Language: C"></div>
+						<div class="item rust" title="Language: Rust"></div>
+						<div class="item ts" title="Language: Typescript"></div>
+					</div>
+				</div>
+			</div>
+			<div class="body">
+				<h2>Links</h2>
+				<div class="list">
+					<ul></ul>
+				</div>
+			</div>
+			<div class="no-links">no links here lol</div>
+		</div>
+	</div>
+</body>
+
 </html>

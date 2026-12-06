@@ -1,3 +1,20 @@
+# 4.3.25 (06 dec 2026)
+- IM STILL ALIVE!
+- re-added music note - song is "make it to the end" by Forrest Nolan
+- removed some quotes on index page
+- changed colors
+| - url colors: from purple to pink
+| - header colors: from green to blue
+- changed signature ascii header font
+- added "dazewave" to projects list
+- new poems/text!
+| + "am-i-ugly.txt"
+| + "demolition.txt"
+| + "family.txt"
+- new images!
+| + "IMG_20261124_021944.jpg"
+| + "IMG_20261206_214112.jpg"
+
 # 4.3.24.4 (20 nov 2026)
 - Quick design fix: projects page with mobile support.
 - updated profile quote

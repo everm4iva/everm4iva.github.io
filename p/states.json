@@ -1,4 +1,26 @@
 {
+    "dazewave": {
+    "state": "active",
+    "icon-src": "./info/daze-solid.png",
+    "title": "Daze",
+    "mininfo": "November 2026 • mobile app",
+    "description": "Ridiculously colorful music app. Serverless, no ads, local-first.",
+    "languages": {
+      "js": true,
+      "rust": false,
+      "c": false,
+      "cpp": false,
+      "cs": false,
+      "css": true,
+      "py": false,
+      "asm": false,
+      "java": true,
+      "ts": false
+    },
+    "urls": {
+      "GitHub": "https://github.com/everm4iva/dazewave"
+    }
+  },
   "sillyguy": {
     "state": "non",
     "icon-src": "./info/sillyguy.png",

@@ -1,5 +1,6 @@
 # Active projects (listed)
 - PuplBrowser
+- DazeWave
 
 # Paused
 - Starl
@@ -7,9 +8,6 @@
 
 # Cooking (in the making)
 - PuplBrowser
-- mooli
-- valency
-- SAB
-- bubbly
+- DazeWave
 
 Other tags or projects may not be listed on purpose.

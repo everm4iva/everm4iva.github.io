@@ -20,4 +20,4 @@ I am constantly updating this website, feel free to explore it.
 - **url:** https://everm4iva.github.io
 - **license:** [Custom - SCRML-WEB](./LICENSE.txt)
 - **changelog:** [changelog.md](./changelog.md)
-- **total dev time**: +3 years (this repo + old one)
+- **total dev time**: +4 years (this repo + old one)

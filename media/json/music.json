@@ -1,13 +1,13 @@
 [
 	{
 		"audio-note": {
-			"title": "Lincoln's Licorice",
-			"artist": "Rain on Fridays",
-			"url": "https://open.spotify.com/track/10BhY2FwLKCNT7WfGiCMGQ",
-			"cover": "./media/audio/cover/lincolslicorice.jpg",
-			"music-src": "./media/audio/Lincoln's-Licorice.mp3",
+			"title": "make it to the end",
+			"artist": "Forrest Nolan",
+			"url": "https://open.spotify.com/track/41CxmysjQm5VPRgurm8STJ",
+			"cover": "./media/audio/cover/indie-movie-soundtrack",
+			"music-src": "./media/audio/make-it-to-the-end.mp3",
 			"lightMode": false,
-			"genre": "grunge",
+			"genre": "Power Pop",
 			"effects": "none"
 		}
 	}

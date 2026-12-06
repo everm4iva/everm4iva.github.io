@@ -36,8 +36,11 @@
 	/* others... */
 	--color-brown-pinecone: #794c32;
 	--color-brown-momjustmadeachocolatecakeandletmelickthebowl: #d3926b;
+
+	--color-winter: #3d46be50;
 }
 
-.overcute.pinecone::before {
-	background-color: var(--color-brown-pinecone);
+.overcute.winter::before {
+	background-color: var(--color-winter);
+	backdrop-filter: blur(10px);
 }
