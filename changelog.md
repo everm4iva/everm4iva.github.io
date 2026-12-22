@@ -1,3 +1,15 @@
+# 4.3.25.2 (22 dec 2026)
+- removed music note
+- added "desease-dumbness.txt" to diary page
+- removed, added and rephrased text sections on the initial page
+- added new banner phrase
+- pink accent color made darker
+- fixed linking, added languages to existing projects in the project page
+- changed background image...
+
+note:
+this last days i've been dealing with personal stuff.. been offline for a while and i dont think i fully recovered yet.
+
 # 4.3.25.1 (08 dec 2026)
 - i forgot what i did...
 

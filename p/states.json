@@ -2,7 +2,7 @@
     "dazewave": {
     "state": "active",
     "icon-src": "./info/daze-solid.png",
-    "title": "Daze",
+    "title": "Daze (in dev)",
     "mininfo": "November 2026 • mobile app",
     "description": "Ridiculously colorful music app. Serverless, no ads, local-first.",
     "languages": {
@@ -78,7 +78,7 @@
       "cpp": false,
       "cs": false,
       "css": false,
-      "py": false,
+      "py": true,
       "asm": false,
       "java": false,
       "ts": false
@@ -116,12 +116,12 @@
     "mininfo": "June 2026 • web game",
     "description": "You click, a character jumps from the bottom of your screen, does this trail funny thing then gravity does it's job and falls off the screen again, simple as that.",
     "languages": {
-      "js": false,
+      "js": true,
       "rust": false,
       "c": false,
       "cpp": false,
       "cs": false,
-      "css": false,
+      "css": true,
       "py": false,
       "asm": false,
       "java": false,
@@ -212,10 +212,10 @@
       "cpp": false,
       "cs": false,
       "css": false,
-      "py": false,
+      "py": true,
       "asm": false,
       "java": false,
-      "ts": false
+      "ts": true
     },
     "urls": {
       "SAP": "https://everm4iva.github.io/sap/archi/info.json"
@@ -234,7 +234,7 @@
       "cpp": false,
       "cs": false,
       "css": false,
-      "py": false,
+      "py": true,
       "asm": false,
       "java": false,
       "ts": false
@@ -255,11 +255,11 @@
       "c": false,
       "cpp": false,
       "cs": false,
-      "css": false,
+      "css": true,
       "py": false,
       "asm": false,
       "java": false,
-      "ts": false
+      "ts": true
     },
     "urls": {}
   },
@@ -314,12 +314,12 @@
     "mininfo": "January 2026 • mobile app",
     "description": "local music app prototype for starl",
     "languages": {
-      "js": true,
+      "js": false,
       "rust": false,
       "c": false,
       "cpp": false,
       "cs": false,
-      "css": true,
+      "css": false,
       "py": false,
       "asm": false,
       "java": false,
@@ -656,7 +656,7 @@
   },
   "rainos": {
     "state": "non",
-    "icon-src": "../media/base/@projects/Streamify/StreamifyIcon.png",
+    "icon-src": "../media/base/@projects/other/rainos.png",
     "title": "RainOs",
     "mininfo": "February 2023 • webOS",
     "description": "A simple base web operating system.",
@@ -690,6 +690,26 @@
       "cs": false,
       "css": false,
       "py": false,
+      "asm": false,
+      "java": false,
+      "ts": false
+    },
+    "urls": {}
+  },
+    "europia": {
+    "state": "non",
+    "icon-src": "../media/base/@projects/other/europia.webp",
+    "title": "europia",
+    "mininfo": "2022-2023 • Discord bot",
+    "description": "Built to moderate an old server + integrate minecraft logs with it",
+    "languages": {
+      "js": false,
+      "rust": false,
+      "c": false,
+      "cpp": false,
+      "cs": false,
+      "css": false,
+      "py": true,
       "asm": false,
       "java": false,
       "ts": false

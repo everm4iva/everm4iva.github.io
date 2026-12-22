@@ -25,7 +25,7 @@
 
   --green: #883c3c;
   --dead-green: #85405d;
-  --pink: #dd80a7;
+  --pink: #6e2b47;
   --neon-purple: #9118be;
   --soft-purple: #7f377f;
   --soft-light-purple: #d37bd3;
@@ -64,7 +64,7 @@
   --audionote-filter: blur(0px);
 
   /* Background & Images */
-  --bg-img: url("../images/background/new/2a99f0d44cda256e5621b9bbece7e424.jpg");
+  --bg-img: url("../images/background/new/7a59db776a59a226ffb80c27fffa5b8e.jpg");
   --bg-filter: blur(2px);
   --bg-opacity: 0.4;
   --bg-pos: 50% 45%;
