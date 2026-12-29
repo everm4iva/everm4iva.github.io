@@ -1,3 +1,10 @@
+# 4.3.25.3 (29 dec 2026)
+- Deleted social media urls.. (cuz privacy)
+- Added new exclusive artwork + new song on stray playlist
+
+Note:
+i am still not ready to go fully online
+
 # 4.3.25.2 (22 dec 2026)
 - removed music note
 - added "desease-dumbness.txt" to diary page
